@@ -30,10 +30,6 @@ As a former member of the Türk Beyin Takımı, I love applying strategic proble
 ![YOLO](https://img.shields.io/badge/-YOLO-141a20?style=flat&logo=yolo&logoColor=white)
 ![MediaPipe](https://img.shields.io/badge/-MediaPipe-141a20?style=flat&logo=mediapipe) 
 ![OpenCV](https://img.shields.io/badge/-OpenCV-141a20?style=flat&logo=opencv) 
-![NumPy](https://img.shields.io/badge/-NumPy-141a20?style=flat&logo=numpy)
-![SciPy](https://img.shields.io/badge/-SciPy-141a20?style=flat&logo=scipy)
-![Pandas](https://img.shields.io/badge/-Pandas-141a20?style=flat&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/-Matplotlib-141a20?style=flat)
 
 **Frontend & Mobile**  
 ![React](https://img.shields.io/badge/-React-141a20?style=flat&logo=react) 
@@ -53,7 +49,6 @@ As a former member of the Türk Beyin Takımı, I love applying strategic proble
 **Backend & API**  
 ![FastAPI](https://img.shields.io/badge/-FastAPI-141a20?style=flat&logo=fastapi&logoColor=009688) 
 ![Django](https://img.shields.io/badge/-Django-141a20?style=flat&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/-Flask-141a20?style=flat&logo=flask&logoColor=white)
 ![Spring](https://img.shields.io/badge/-Spring-141a20?style=flat&logo=spring)
 ![SQLAlchemy](https://img.shields.io/badge/-SQLAlchemy-141a20?style=flat&logo=sqlalchemy&logoColor=white)
 ![Prisma](https://img.shields.io/badge/-Prisma-141a20?style=flat&logo=prisma&logoColor=white) 
